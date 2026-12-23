@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fee & Profit Calculator</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header><img src="icons/icon48.png" alt="" width="28" height="28"><h1>Fee &amp; Profit Calculator<span>For eBay US sellers, in USD</span></h1></header>
+<main>
+  <section class="result" aria-live="polite">
+    <div class="big"><span id="profitLabel">Your profit</span><strong id="profit">$0.00</strong></div>
+    <dl>
+      <div><dt>eBay fees</dt><dd id="fees">$0.00</dd></div>
+      <div><dt>Break-even price</dt><dd id="breakEven">$0.00</dd></div>
+      <div><dt>Margin</dt><dd id="margin">0%</dd></div>
+    </dl>
+  </section>
+  <p id="note" class="note" hidden></p>
+  <form id="form" autocomplete="off">
+    <div class="grid">
+      <label>Item price<input id="price" inputmode="decimal" value="100.00"></label>
+      <label>Shipping charged<input id="shipping" inputmode="decimal" value="0.00"></label>
+      <label>Item cost<input id="cost" inputmode="decimal" value="0.00"></label>
+      <label>Your shipping cost<input id="postage" inputmode="decimal" value="0.00"></label>
+    </div>
+    <label>Category<select id="category"></select></label>
+    <label>eBay Store<select id="store"><option value="">No Store or Starter</option><option value="1">Basic, Premium, Anchor or Enterprise</option></select></label>
+    <details>
+      <summary>Sales tax, ads and international</summary>
+      <div class="grid">
+        <label>Sales tax paid by buyer<input id="tax" inputmode="decimal" value="0.00"></label>
+        <label>Promoted ad rate (%)<input id="ad" inputmode="decimal" value="0"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="intl"> International fee applies (1.65%)</label>
+    </details>
+  </form>
+  <details class="lines"><summary>Fee breakdown</summary>
+    <dl>
+      <div><dt>Final value fee</dt><dd id="fvf"></dd></div>
+      <div><dt>Per-order fee</dt><dd id="perOrder"></dd></div>
+      <div><dt>International fee</dt><dd id="intlFee"></dd></div>
+      <div><dt>Ad fee</dt><dd id="adFee"></dd></div>
+    </dl>
+  </details>
+</main>
+<footer>
+  <p>Fees last checked <span id="checked"></span>. Estimates only.</p>
+  <p><a href="https://lifeeasekit.com/tools/ebay-fee-calculator/" target="_blank" rel="noopener">Full calculator</a> · <a href="https://lifeeasekit.com/tools/" target="_blank" rel="noopener">Etsy, Depop and more</a></p>
+  <p class="small">Not affiliated with or endorsed by eBay Inc.</p>
+</footer>
+<script src="fees.js"></script><script src="reader.js"></script><script src="popup.js"></script>
+</body>
+</html>
