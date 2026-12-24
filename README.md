@@ -16,6 +16,10 @@ It uses the same fee schedule as the [eBay Fee Calculator](https://lifeeasekit.c
 
 A $100 sale in most categories, without a Store: 13.6% + $0.40 = **$14.00** in fees.
 
+## Install
+
+Get LifeEaseKit from [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fhdinnbogfcacmodffbjalnmenenbnfm).
+
 ## Install from source
 
 1. Download this repository and unzip it.
