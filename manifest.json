@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "LifeEaseKit: Fee & Profit Calculator for eBay Sellers",
-  "short_name": "LifeEaseKit Fees",
+  "short_name": "LifeEaseKit",
   "version": "1.0.0",
   "description": "See US seller fees, profit and break-even price for an eBay sale, without leaving the listing. Free, no account, no tracking.",
   "homepage_url": "https://lifeeasekit.com/",
